@@ -1,8 +1,6 @@
 # Cart_Abandonment_Analysis
 Cart abandonment funnel analysis on Google's GA4 sample e-commerce data using SQL, Google BigQuery and Power BI, with an interactive dashboard and an A/B test recommendation.
 
-# Cart Abandonment Analysis
-
 ## Business question
 Where in the checkout flow are customers dropping off most, and what
 should the product team fix first?
